@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grocery Tracker</title>
+</head>
+<body>
+    <h1>Shopping List</h1>
+
+    <div>
+        <input type="text" id="itemName" placeholder="Item Name">
+        <input type="number" id="itemQty" placeholder="Quantity">
+        <button id="addBtn">Add Item</button>
+    </div>
+
+    <table border="1" style="margin-top: 20px; width: 300px;">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Qty</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="groceryList">
+            <!-- Items will appear here -->
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
